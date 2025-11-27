@@ -9,7 +9,7 @@ import pandas as pd
 
 def download_dataset():
     """Download the latest version of the Ultimate UFC Dataset from Kaggle."""
-    path = kagglehub.dataset_download("mdabbert/ultimate-ufc-dataset")
+    path = kagglehub.dataset_download("mdabbert/ultimate-ufc-dataset", path='../data/raw')
     print("Path to dataset files:", path)
     return path
 
