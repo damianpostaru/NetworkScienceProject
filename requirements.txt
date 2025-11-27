@@ -1,2 +1,8 @@
-kagglehub
 pandas
+numpy
+networkx
+scikit-learn
+matplotlib
+seaborn
+unidecode
+kagglehub
