@@ -17,9 +17,10 @@ DATA_PROCESSED = PROJECT_ROOT / "data/processed"
 FIGURES = PROJECT_ROOT / "figures"
 REPORTS = PROJECT_ROOT / "reports"
 SLIDES = PROJECT_ROOT / "slides"
+RESULTS = PROJECT_ROOT / "results"
 
 # Ensure directories exist
 def ensure_directories():
     """Create all necessary directories if they don't exist."""
-    for directory in [DATA_RAW, DATA_PROCESSED, FIGURES, REPORTS, SLIDES]:
+    for directory in [DATA_RAW, DATA_PROCESSED, FIGURES, REPORTS, SLIDES, RESULTS]:
         directory.mkdir(parents=True, exist_ok=True)
